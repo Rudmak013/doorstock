@@ -1,0 +1,16 @@
+{
+  "name": "doorstock",
+  "version": "1.0.0",
+  "description": "Offline-first stock, sales and analytics manager for a door manufacturing factory (raw materials, finished doors, showroom hardware).",
+  "private": true,
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server/index.js",
+    "seed:demo": "node --no-warnings=ExperimentalWarning scripts/seed-demo.js",
+    "test": "node --no-warnings=ExperimentalWarning --test test/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "UNLICENSED"
+}
